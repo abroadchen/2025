@@ -4604,6 +4604,7 @@ add_executable(codeforces
         "src/1141B Maximal Continuous Rest.cpp"
         "src/1141C Polycarp Restores Permutation.cpp"
         "src/1141D Colored Boots.cpp"
+        "src/1141E Superhero Battle.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
