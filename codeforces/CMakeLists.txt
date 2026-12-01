@@ -4605,6 +4605,18 @@ add_executable(codeforces
         "src/1141C Polycarp Restores Permutation.cpp"
         "src/1141D Colored Boots.cpp"
         "src/1141E Superhero Battle.cpp"
+        "src/1141F1 Same Sum Blocks (Easy).cpp"
+        "src/1141F2 Same Sum Blocks (Hard).cpp"
+        "src/1141G Privatization of Roads in Treeland.cpp"
+        "src/1142A The Beatles.cpp"
+        "src/1142B Lynyrd Skynyrd.cpp"
+        "src/1142C U2.cpp"
+        "src/1142D Foreigner.cpp"
+        "src/1042E Pink Floyd.cpp"
+        "src/1143A The Doors.cpp"
+        "src/1143B Nirvana.cpp"
+        "src/1143C Queen.cpp"
+        "src/1144A Diverse Strings.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
