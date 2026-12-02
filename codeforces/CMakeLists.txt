@@ -4617,6 +4617,12 @@ add_executable(codeforces
         "src/1143B Nirvana.cpp"
         "src/1143C Queen.cpp"
         "src/1144A Diverse Strings.cpp"
+        "src/1144B Parity Alternated Deletions.cpp"
+        "src/1144C Two Shuffled Sequence.cpp"
+        "src/1144D Equalize Them All.cpp"
+        "src/1144E Median String.cpp"
+        "src/1144F Graph Without Long Directed Paths.cpp"
+        "src/1144G Two Merged Sequences.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
