@@ -4623,6 +4623,16 @@ add_executable(codeforces
         "src/1144E Median String.cpp"
         "src/1144F Graph Without Long Directed Paths.cpp"
         "src/1144G Two Merged Sequences.cpp"
+        "src/1145A Thanos Sort.cpp"
+        "src/1145B Kanban Numbers.cpp"
+        "src/1145C Mystery Circuit.cpp"
+        "src/1145D Pigeon d'Or.cpp"
+        "src/1145E Fourier Doodles.cpp"
+        "src/1145F Neat Words.cpp"
+        "src/1145G AI Takeover.cpp"
+        "src/1146A Love \"A\".cpp"
+        "src/1146B Hate \"A\".cpp"
+        "src/1146C Tree Diameter.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
