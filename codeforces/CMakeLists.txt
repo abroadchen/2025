@@ -4633,6 +4633,7 @@ add_executable(codeforces
         "src/1146A Love \"A\".cpp"
         "src/1146B Hate \"A\".cpp"
         "src/1146C Tree Diameter.cpp"
+        "src/1146D Frog Jumping.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
