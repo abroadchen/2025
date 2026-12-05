@@ -4634,6 +4634,16 @@ add_executable(codeforces
         "src/1146B Hate \"A\".cpp"
         "src/1146C Tree Diameter.cpp"
         "src/1146D Frog Jumping.cpp"
+        "src/1146E Hot is Cold!!!.cpp"
+        "src/1146F Leaf Partition.cpp"
+        "src/1146G Zoning Restrictions.cpp"
+        "src/1146H Satanic Panic.cpp"
+        "src/1147A Hide and Seek.cpp"
+        "src/1147B Chladni Figure.cpp"
+        "src/1147C Thanos Nim.cpp"
+        "src/1147D Palindrome XOR.cpp"
+        "src/1147E Rainbow Coins.cpp"
+        "src/1147F Zigzag Game!!!.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
