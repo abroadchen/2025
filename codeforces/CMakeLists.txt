@@ -4644,6 +4644,17 @@ add_executable(codeforces
         "src/1147D Palindrome XOR.cpp"
         "src/1147E Rainbow Coins.cpp"
         "src/1147F Zigzag Game!!!.cpp"
+        "src/1148A Another One Bites The Dust.cpp"
+        "src/1148B Born This Way.cpp"
+        "src/1148C Crazy Diamond.cpp"
+        "src/1148D Dirty Deeds Done Dirt Cheap.cpp"
+        "src/1148E Earth Wind and Fire.cpp"
+        "src/1148F Foo Fighters.cpp"
+        "src/1148G Gold Experience.cpp"
+        "src/1148H Holy Diver!!!!.cpp"
+        "src/1149A Prefix Sum Primes.cpp"
+        "src/1149B Three Religions.cpp"
+        "src/1149C Tree Generator™.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
