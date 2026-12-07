@@ -4655,6 +4655,13 @@ add_executable(codeforces
         "src/1149A Prefix Sum Primes.cpp"
         "src/1149B Three Religions.cpp"
         "src/1149C Tree Generator™.cpp"
+        "src/1149D Abandoning Roads.cpp"
+        "src/1149E Election Promises.cpp"
+        "src/1150A Stock Arbitraging .cpp"
+        "src/1150B Tiling Challenge.cpp"
+        "src/1151A Maxim and Biology.cpp"
+        "src/1151B Dima and a Bad XOR.cpp"
+        "src/1151C Problem for Nazar.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
