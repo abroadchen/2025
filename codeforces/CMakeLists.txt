@@ -4662,6 +4662,12 @@ add_executable(codeforces
         "src/1151A Maxim and Biology.cpp"
         "src/1151B Dima and a Bad XOR.cpp"
         "src/1151C Problem for Nazar.cpp"
+        "src/1151D Stas and the Queue at the Buffet.cpp"
+        "src/1151E Number of Components.cpp"
+        "src/1151F Sonya and Informatics.cpp"
+        "src/1152A Neko Finds Grapes.cpp"
+        "src/1152B Neko Performs Cat Furrier Transform.cpp"
+        "src/1152C Neko does Maths.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
