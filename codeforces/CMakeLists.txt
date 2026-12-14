@@ -4779,6 +4779,19 @@ add_executable(codeforces
         "src/1176D Recover it!.cpp"
         "src/1176E Cover it!.cpp"
         "src/1176F Destroy it!.cpp"
+        "src/1177A Digits Sequence (Easy Edition).cpp"
+        "src/1177B Digits Sequence (Hard Edition).cpp"
+        "src/1178A Prime Minister .cpp"
+        "src/1178B WOW Factor.cpp"
+        "src/1178C Tiles .cpp"
+        "src/1178D Prime Graph.cpp"
+        "src/1178E Archaeology.cpp"
+        "src/1178F1 Short Colorful Strip .cpp"
+        "src/1178F2 Long Colorful Strip.cpp"
+        "src/1178G The Awesomest Vertex.cpp"
+        "src/1178H Stock Exchange.cpp"
+        "src/1179A Valeriy and Deque .cpp"
+        "src/1179B Tolik and His Uncle.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
