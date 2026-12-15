@@ -4792,6 +4792,15 @@ add_executable(codeforces
         "src/1178H Stock Exchange.cpp"
         "src/1179A Valeriy and Deque .cpp"
         "src/1179B Tolik and His Uncle.cpp"
+        "src/1179C Serge and Dining Room!!!.cpp"
+        "src/1179D Fedor Runs for President!!!.cpp"
+        "src/1179E Alesya and Discrete Math.cpp"
+        "src/1180A Alex and a Rhombus .cpp"
+        "src/1180B Nick and Array.cpp"
+        "src/1181A Chunga-Changa .cpp"
+        "src/1181B Split a Number.cpp"
+        "src/1181C Problem A. Flag.cpp"
+        "src/1181D Irrigation.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
