@@ -4801,6 +4801,10 @@ add_executable(codeforces
         "src/1181B Split a Number.cpp"
         "src/1181C Problem A. Flag.cpp"
         "src/1181D Irrigation.cpp"
+        "src/1181E1 A Story of One Country (Easy).cpp"
+        "src/1181E2 A Story of One Country (Hard)!!!.cpp"
+        "src/1182A Filling Shapes.cpp"
+        "src/1182B Plus from Picture.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
