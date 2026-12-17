@@ -4805,6 +4805,18 @@ add_executable(codeforces
         "src/1181E2 A Story of One Country (Hard)!!!.cpp"
         "src/1182A Filling Shapes.cpp"
         "src/1182B Plus from Picture.cpp"
+        "src/1182C Beautiful Lyrics.cpp"
+        "src/1182D Complete Mirror.cpp"
+        "src/1182E Product Oriented Recurrence.cpp"
+        "src/1182F Maximum Sine.cpp"
+        "src/1183A Nearest Interesting Number.cpp"
+        "src/1183B Equalize Prices.cpp"
+        "src/1183C Computer Game.cpp"
+        "src/1183D Candy Box (easy version).cpp"
+        "src/1183E Subsequences (easy version).cpp"
+        "src/1183F Topforces Strikes Back.cpp"
+        "src/1183G Candy Box (hard version).cpp"
+        "src/1183H Subsequences (hard version) .cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
