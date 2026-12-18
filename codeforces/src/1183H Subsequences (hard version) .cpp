@@ -4,56 +4,51 @@
 
 /**
 真正学会的起点..
-f[i][len] 表示从位置 i 之后（可能以 i 开头的后缀）能构成的不同、长度为 len 的子序列个数。
-
-初始化：f[i][1] = 1，每个位置到结尾构成长度 1 的子序列至少 1 个（字符本身）。
-递推：f[i][len] += f[j][len-1]，从 i 后面每个不重复字符 j 出发，接上从 j 开始构成长度 len-1 的子序列。
-用 v[] 标记已出现的字符做去重（同样字符只能作为开头一次），避免重复计数。
-每步 min(…, k) 截断，防止数值过大溢出。
-f[0][len] 就是全串不同子序列中长度为 len 的数量
-从 i = n 到 0 递减，即按长度从长到短（长度为 n-i）。
-sum = f[0][i+1]：当前长度子序列数量。
-若 k > sum：全部取走，k -= sum，价值累加 (n-i)*sum（长度 n-i × 数量）。
-否则取 k 个（价值 (n-i)*k），k=0 结束。
-如果所有子序列全取完仍不够 k（k>0），无解输出 -1；否则输出最小总价值 ans
+f[i][j][c]：考虑 前 i 个字符，能构成的不同、长度为 j、且以字符 c 结尾的子序列个数。
+s[i][j] ：前缀和闭环前的汇总——前 i 个字符中，长度为 j 的所有不同子序列总数（对所有结尾字符累加）。即 s[i][j] = Σ_c f[i][j][c]。
+去重核心（按结尾字符分类）：
+当 c == a[i]（当前字符要作为结尾）时：f[i][j][c] += s[i-1][j-1]——即以 a[i] 结尾的长 j 子序列，由"前 i-1 个字符构成长 j-1 的任意子序列 + 补上 a[i]"得到，用 s[i-1][j-1]（前 i-1 全部）计数。这种以同一字符结尾只计一次，避免重复。
+否则（结尾字符不是 a[i]）：f[i][j][c] += f[i-1][j][c]——沿用前 i-1 个字符中同样以 c 结尾的子序列个数，即不选 a[i]。
+s[i][j] += f[i][j][c] 累加得到总不同子序列数。
+全程 min(…, k) 截断防溢出。
+于是 s[n][len] = 全串中长度为 len 的不同子序列总数
+先设 s[n][0] = 1（空子序列）。
+从 i = n 到 0 递减（长度从长到短，长度 = n-i）。
+若该长度数量 s[n][i] > k，取 k 个，价值 k*(n-i)，k=0 结束；
+否则全取：ans += s[n][i]*(n-i); k -= s[n][i]
+所有子序列都取完仍不够 k 则无解输出 -1，否则输出最小总价值 ans
 */
 #include <bits/stdc++.h>
 #define fast ios_base::sync_with_stdio(0), cin.tie(0), cout.tie(0)
-#define rep(i,n) for(int i=0;i<=n;i++)
+#define rep(i,n) for(int i=1;i<=n;i++)
 #define ll long long
 using namespace std;
-inline int rd() {
-    int f = 0, ch = 0; int x = 0;
-    for (; !isdigit(ch); ch = getchar()) if (ch == '-') f = 1;
-    for (; isdigit(ch); ch = getchar()) x = (x<<1)+(x<<3)+(ch&15);
-    if (f) x = -x;
-    return x;
-}
-constexpr int N = 200;
+constexpr int N = 105;
 
 int n;
-ll k, f[N][N], ans;
-char s[N];
-bool v[30];
+ll k, f[N][N][26], s[N][N], ans;
+string a;
 int main() {
     fast;
-    n = rd(); k = rd(); scanf("%s", s+1);
-    rep(i,n) f[i][1] = 1;
-    for (int len = 2; len <= n+1; len++) rep(i,n) {
-        memset(v,0,sizeof(v));
-        for (int j = i+1; j <= n; j++) if (!v[s[j]-'a']) {
-            v[s[j]-'a'] = 1;
-            f[i][len] += f[j][len-1];
-            f[i][len] = min(f[i][len], k);
+    cin >> n >> k >> a; a = ' ' + a;
+    rep(i,n) {
+        f[i][1][a[i]-'a'] = 1;
+        rep(j,i) {
+            for (int c = 0; c < 26; c++) {
+                if (c+'a' == a[i]) f[i][j][c] += s[i-1][j-1];
+                else f[i][j][c] += f[i-1][j][c];
+                if (f[i][j][c] > k) f[i][j][c] = k;
+                s[i][j] += f[i][j][c];
+            }
+            if (s[i][j] > k) s[i][j] = k;
         }
     }
+    s[n][0] = 1;
     for (int i = n; i >= 0; i--) {
-        ll sum = f[0][i+1];
-        memset(v,0,sizeof(v));
-        if (k > sum) { k -= sum; ans += (n-i)*sum; }
-        else { ans += (n-i)*k; k = 0; }
+        if (s[n][i] > k) { ans += k*(n-i); k = 0; break; }
+        ans += s[n][i]*(n-i); k -= s[n][i];
     }
-    if (k > 0) { cout << "-1\n"; return 0; }
+    if (k) { cout << "-1\n"; return 0; }
     cout << ans << '\n';
     return 0;
 }

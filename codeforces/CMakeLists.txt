@@ -4817,6 +4817,17 @@ add_executable(codeforces
         "src/1183F Topforces Strikes Back.cpp"
         "src/1183G Candy Box (hard version).cpp"
         "src/1183H Subsequences (hard version) .cpp"
+        "src/1184A1 Heidi Learns Hashing (Easy).cpp"
+        "src/1184A2 Heidi Learns Hashing (Medium) .cpp"
+        "src/1184A3 Heidi Learns Hashing (Hard).cpp"
+        "src/1184B1 The Doctor Meets Vader (Easy).cpp"
+        "src/1184B2 The Doctor Meets Vader (Medium).cpp"
+        "src/1184B3 The Doctor Meets Vader (Hard).cpp"
+        "src/1184C1 Heidi and the Turing Test (Easy).cpp"
+        "src/1184C2 Heidi and the Turing Test (Medium).cpp"
+        "src/1184C3 Heidi and the Turing Test (Hard) .cpp"
+        "src/1184D1 Parallel Universes (Easy) .cpp"
+        "src/1184D2 Parallel Universes (Hard)!!!.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
