@@ -4828,6 +4828,15 @@ add_executable(codeforces
         "src/1184C3 Heidi and the Turing Test (Hard) .cpp"
         "src/1184D1 Parallel Universes (Easy) .cpp"
         "src/1184D2 Parallel Universes (Hard)!!!.cpp"
+        "src/1184E1 Daleks' Invasion (easy).cpp"
+        "src/1184E2 Daleks' Invasion (medium).cpp"
+        "src/1184E3 Daleks' Invasion (hard).cpp"
+        "src/1185A Ropewalkers .cpp"
+        "src/1185B Email from Polycarp.cpp"
+        "src/1185C1 Exam in BerSU (easy version).cpp"
+        "src/1185C2 Exam in BerSU (hard version).cpp"
+        "src/1185D Extra Element.cpp"
+        "src/1185E Polycarp and Snakes.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
