@@ -4837,6 +4837,9 @@ add_executable(codeforces
         "src/1185C2 Exam in BerSU (hard version).cpp"
         "src/1185D Extra Element.cpp"
         "src/1185E Polycarp and Snakes.cpp"
+        "src/1185F Two Pizzas.cpp"
+        "src/1185G1 Playlist for Polycarp (easy version) .cpp"
+        "src/1185G2 Playlist for Polycarp (hard version) .cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
