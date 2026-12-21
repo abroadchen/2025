@@ -4840,6 +4840,18 @@ add_executable(codeforces
         "src/1185F Two Pizzas.cpp"
         "src/1185G1 Playlist for Polycarp (easy version) .cpp"
         "src/1185G2 Playlist for Polycarp (hard version) .cpp"
+        "src/1186A Vus the Cossack and a Contest.cpp"
+        "src/1186C Vus the Cossack and Strings.cpp"
+        "src/1186D Vus the Cossack and Numbers.cpp"
+        "src/1186E Vus the Cossack and a Field.cpp"
+        "src/1186F Vus the Cossack and a Graph.cpp"
+        "src/1187A Stickers and Toys.cpp"
+        "src/1187B Letters Shop.cpp"
+        "src/1187C Vasya And Array.cpp"
+        "src/1187D Subarray Sorting.cpp"
+        "src/1187E Tree Painting.cpp"
+        "src/1187F Expected Square Beauty.cpp"
+        "src/1187G Gang Up.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
