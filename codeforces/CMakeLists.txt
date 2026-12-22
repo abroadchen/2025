@@ -4852,6 +4852,18 @@ add_executable(codeforces
         "src/1187E Tree Painting.cpp"
         "src/1187F Expected Square Beauty.cpp"
         "src/1187G Gang Up.cpp"
+        "src/1188A1 Add on a Tree.cpp"
+        "src/1188A2 Add on a Tree: Revolution!!!.cpp"
+        "src/1188B Count Pairs.cpp"
+        "src/1188C Array Beauty.cpp"
+        "src/1188D Make Equal!!!.cpp"
+        "src/1188E Problem from Red Panda.cpp"
+        "src/1189A Keanu Reeves.cpp"
+        "src/1189B Number Circle.cpp"
+        "src/1189C Candies!.cpp"
+        "src/1190A Tokitsukaze and Discard Items!!.cpp"
+        "src/1190B Tokitsukaze, CSL and Stone Game.cpp"
+        "src/1190C Tokitsukaze and Duel .cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
