@@ -4864,6 +4864,22 @@ add_executable(codeforces
         "src/1190A Tokitsukaze and Discard Items!!.cpp"
         "src/1190B Tokitsukaze, CSL and Stone Game.cpp"
         "src/1190C Tokitsukaze and Duel .cpp"
+        "src/1190D Tokitsukaze and Strange Rectangle.cpp"
+        "src/1190E Tokitsukaze and Explosion.cpp"
+        "src/1190F Tokitsukaze and Powers.cpp"
+        "src/1191A Tokitsukaze and Enhancement.cpp"
+        "src/1191B Tokitsukaze and Mahjong.cpp"
+        "src/1192B Dynamic Diameter!!!.cpp"
+        "src/1192A Building Skyscrapers!!!!.cpp"
+        "src/1192C Cubeword.cpp"
+        "src/1193A Amusement Park.cpp"
+        "src/1193B Magic Tree.cpp"
+        "src/1193C Scissors and Tape.cpp"
+        "src/1194A Remove a Progression.cpp"
+        "src/1194B Yet Another Crosses Problem.cpp"
+        "src/1194C From S To T.cpp"
+        "src/1194D 1-2-K Game.cpp"
+        "src/1194E Count The Rectangles.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
