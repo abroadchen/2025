@@ -4880,6 +4880,22 @@ add_executable(codeforces
         "src/1194C From S To T.cpp"
         "src/1194D 1-2-K Game.cpp"
         "src/1194E Count The Rectangles.cpp"
+        "src/1194F Crossword Expert.cpp"
+        "src/1194G Another Meme Problem.cpp"
+        "src/1195A Drinks Choosing.cpp"
+        "src/1195B Sport Mafia.cpp"
+        "src/1195C Basketball Exercise.cpp"
+        "src/1195D1 Submarine in the Rybinsk Sea (easy edition).cpp"
+        "src/1195D2 Submarine in the Rybinsk Sea (hard edition).cpp"
+        "src/1195E OpenStreetMap.cpp"
+        "src/1195F Geometers Anonymous Club.cpp"
+        "src/1196A Three Piles of Candies .cpp"
+        "src/1196B Odd Sum Segments.cpp"
+        "src/1196C Robot Breakout.cpp"
+        "src/1196D1 RGB Substring (easy version).cpp"
+        "src/1196D2 RGB Substring (hard version).cpp"
+        "src/1196E Connected Component on a Chessboard.cpp"
+        "src/1196F K-th Path.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
