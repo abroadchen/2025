@@ -4896,6 +4896,12 @@ add_executable(codeforces
         "src/1196D2 RGB Substring (hard version).cpp"
         "src/1196E Connected Component on a Chessboard.cpp"
         "src/1196F K-th Path.cpp"
+        "src/1197A DIY Wooden Ladder.cpp"
+        "src/1197B Pillars.cpp"
+        "src/1197C Array Splitting.cpp"
+        "src/1197D Yet Another Subarray Problem.cpp"
+        "src/1197E Culture Code.cpp"
+        "src/1197F Coloring Game.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
