@@ -4902,6 +4902,12 @@ add_executable(codeforces
         "src/1197D Yet Another Subarray Problem.cpp"
         "src/1197E Culture Code.cpp"
         "src/1197F Coloring Game.cpp"
+        "src/1198A MP3.cpp"
+        "src/1198B Welfare State.cpp"
+        "src/1198C Matching vs Independent Set.cpp"
+        "src/1198D Rectangle Painting 1 .cpp"
+        "src/1198E Rectangle Painting 2.cpp"
+        "src/1198F GCD Groups 2.cpp"
 )
 
 set_target_properties(codeforces PROPERTIES
